@@ -30,6 +30,7 @@
     "React": "JavaScript library for building modern user interfaces.",
     "Php": "Server-side scripting language mainly used for web development.",
     "Tailwind": "Utility-first CSS framework for rapid and responsive design.",
+    "n8n": "Open-source workflow automation tool.",
     "Docker": "Containerization platform for deploying and managing applications in isolated environments.",
     "Azure": "Microsoft suite for application lifecycle management, CI/CD, and deployment.",
     "Dotnet": "Open-source framework by Microsoft for building modern and high-performance web applications.",
@@ -42,14 +43,15 @@
     },
     "Experiences": {
         "Title": "My Experience",
-    "Warehouse": {
-      "Role": "Warehouse Associate",
-      "Company": "Amazon Delivery Center",
-      "Period": "Oct 2024 - Present",
-      "Desc1": "Receiving, sorting, and preparing packages for delivery.",
-      "Desc2": "Using warehouse management tools to ensure product traceability.",
-      "Desc3": "Strict compliance with safety and quality procedures."
-    },
+    "Destinyz": {
+    "Role": "Independent Contractor",
+    "Company": "Destinyz",
+    "Period": "Aug 2025 - Present",
+    "Desc1": "Design and develop web applications with React and Laravel, integrating frontend components with backend services and REST APIs.",
+    "Desc2": "Contribute to application architecture, authentication processes, and client-server integrations.",
+    "Desc3": "Lead code reviews for Git pull requests and maintain containerized local development environments.",
+    "Desc4": "Write scripts to facilitate application creation and deployment processes on Google Cloud Platform."
+  },
     "Orange": {
       "Role": "Full Stack Web Developer",
       "Company": "Orange Cameroun",

@@ -30,6 +30,7 @@
         "React": "Bibliothèque JavaScript pour construire des interfaces utilisateur modernes.",
         "Php": "Langage de script côté serveur principalement utilisé pour le développement web.",
         "Tailwind": "Framework CSS utilitaire pour un design rapide et réactif.",
+        "n8n": "Outil d'automatisation de workflow open-source.",
         "Docker": "Plateforme de conteneurisation permettant de déployer et gérer des applications dans des environnements isolés.",
         "Azure": "Suite d’outils Microsoft pour la gestion du cycle de vie des applications, l’intégration continue et le déploiement.",
         "Dotnet": "Framework open-source de Microsoft pour développer des applications web modernes et performantes.",
@@ -43,13 +44,15 @@
     
         "Experiences": {
         "Title": "Mon Parcours",
-  "Warehouse": {
-    "Role": "Préparateur de commandes",
-    "Company": "Centre de livraison Amazon",
-    "Period": "Oct 2024 - Présent",
-    "Desc1": "Réception, tri et préparation des colis pour la livraison.",
-    "Desc2": "Utilisation d'outils de gestion d'entrepôt pour assurer la traçabilité des produits.",
-    "Desc3": "Respect strict des procédures de sécurité et de qualité."
+  
+  "Destinyz": {
+    "Role": "Contracteur indépendant",
+    "Company": "Destinyz",
+    "Period": "Aug 2025 - Présent",
+    "Desc1": "Concevoir et développer des applications web avec React et Laravel, en intégrant les composants frontend aux services backend et aux API REST.",
+    "Desc2": "Contribuer à l'architecture des applications, aux processus d'authentification et aux intégrations client-serveur.",
+    "Desc3": "Diriger les revues de code des demandes d'extraction Git et maintenir les environnements de développement locaux conteneurisés.",
+    "Desc4": "Rédiger des scripts facilitant la création des applications et leurs processus de déploiement sur Google Cloud Platform."
   },
   "Orange": {
     "Role": "Développeur Web Full Stack",

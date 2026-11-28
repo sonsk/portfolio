@@ -19,6 +19,12 @@ export const techs = (t) => [
     tag: "frontend"
   },
   {
+    name: "n8n",
+    img: "/images/n8n.png",
+    desc: t("Techs.n8n", "Open-source workflow automation tool."),
+    tag: "orchestrateur"
+  },
+  {
     name: "Docker",
     img: "/images/docker.png",
     desc: t("Techs.Docker", "Containerization platform for deploying and managing applications in isolated environments."),

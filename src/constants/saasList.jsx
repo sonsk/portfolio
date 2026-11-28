@@ -1,5 +1,5 @@
 export const saasList = [
-  {
+ /* {
     title: "QuickChoice",
     shortDesc: "Un jeu interactif pour faciliter vos décisions.",
     description: "QuickChoice transforme la prise de décision en un jeu amusant et engageant. Ajoutez vos options, laissez l’application vous guider et découvrez vos choix de manière ludique, tout en restant pratique pour la vie quotidienne.",
@@ -8,4 +8,5 @@ export const saasList = [
     demoLink: "https://quickchoice-sks.vercel.app/",
     githubLink: "https://github.com/sonsk/quickchoice",
   }
+    */
 ];

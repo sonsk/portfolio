@@ -18,7 +18,7 @@ export default function SaaS() {
         transition={{ duration: 0.6 }}
         className="text-4xl font-bold mb-4 text-center"
       >
-        🖥️ {t("Saas.Title")}
+        {t("Saas.Title")}
       </motion.h2>
 
       <motion.p
