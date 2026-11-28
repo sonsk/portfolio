@@ -1,12 +1,13 @@
 export const experiences = (t) => [
   {
-    role: t("Experiences.Warehouse.Role", "Warehouse Associate"),
-    company: t("Experiences.Warehouse.Company", "Amazon Delivery Center"),
-    period: t("Experiences.Warehouse.Period", "Oct 2024 - Present"),
+    role: t("Experiences.Destinyz.Role", "Destinyz Associate"),
+    company: t("Experiences.Destinyz.Company", "Amazon Delivery Center"),
+    period: t("Experiences.Destinyz.Period", "Oct 2024 - Present"),
     description: [
-      t("Experiences.Warehouse.Desc1", "Réception, tri et préparation des colis pour la livraison."),
-      t("Experiences.Warehouse.Desc2", "Utilisation d'outils de gestion d'entrepôt pour assurer la traçabilité des produits."),
-      t("Experiences.Warehouse.Desc3", "Respect strict des procédures de sécurité et de qualité.")
+      t("Experiences.Destinyz.Desc1", "Concevoir et développer des applications web avec React et Laravel, en intégrant les composants frontend aux services backend et aux API REST."),
+      t("Experiences.Destinyz.Desc2", "Contribuer à l'architecture des applications, aux processus d'authentification et aux intégrations client-serveur."),
+      t("Experiences.Destinyz.Desc3", "Diriger les revues de code des demandes d'extraction Git et maintenir les environnements de développement."),
+      t("Experiences.Destinyz.Desc4", "Rédiger des scripts facilitant la création des applications et leurs processus de déploiement sur Google Cloud Platform.")
     ],
     outils: []
   },

@@ -2,6 +2,12 @@ import { useTranslation } from "react-i18next";
 
 export const inProgress = (t) => [
   {
+    name: t("InProgress.Destinyz"),
+    img: "/images/destinyz.avif",
+    desc: t("InProgress.DestinyzDesc"),
+    url: "",
+  },
+  {
     name: t("InProgress.Coursera"),
     img: "/images/google.png",
     desc: t("InProgress.CourseraDesc"),

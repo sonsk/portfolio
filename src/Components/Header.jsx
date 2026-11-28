@@ -23,10 +23,10 @@ export default function Header() {
     <header className="w-full bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
       <div className="max-w-5xl mx-auto px-6 py-4 flex flex-col items-center">
         {/* Nom + rôle */}
-        <h1 className="text-3xl md:text-5xl font-bold text-gray-900 text-center tracking-wide">
+        <h1 className="text-2xl md:text-2xl font-bold text-gray-900 text-center tracking-wide">
           STEVE SONFACK KEMDONG
         </h1>
-        <p className="mt-2 text-gray-600 font-medium text-lg md:text-2xl text-center">
+        <p className="mt-2 text-gray-600 font-medium text-lg md:text-xl text-center">
           FULL-STACK WEB DEVELOPER
         </p>
 

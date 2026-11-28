@@ -51,7 +51,7 @@
     "Period": "Aug 2025 - Présent",
     "Desc1": "Concevoir et développer des applications web avec React et Laravel, en intégrant les composants frontend aux services backend et aux API REST.",
     "Desc2": "Contribuer à l'architecture des applications, aux processus d'authentification et aux intégrations client-serveur.",
-    "Desc3": "Diriger les revues de code des demandes d'extraction Git et maintenir les environnements de développement locaux conteneurisés.",
+    "Desc3": "Diriger les revues de code des demandes d'extraction Git et maintenir les environnements de développement.",
     "Desc4": "Rédiger des scripts facilitant la création des applications et leurs processus de déploiement sur Google Cloud Platform."
   },
   "Orange": {
@@ -86,6 +86,8 @@
 },
    "InProgress": {
         "Title": "En cours",
+        "Destinyz": "Contracteur indépendant chez Destinyz",
+        "DestinyzDesc": "Concevoir et développer des applications web avec React et Laravel sur Google Cloud Platform.",
         "Coursera": "Google Cybersecurity Professional Certificate (Coursera)",
         "CourseraDesc": "Certification Coursera en cybersécurité proposée par Google.",
         "DESS": "DESS en Cybersécurité",

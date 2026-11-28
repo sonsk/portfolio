@@ -43,14 +43,14 @@
     },
     "Experiences": {
         "Title": "My Experience",
-        
+
     "Destinyz": {
     "Role": "Independent Contractor",
     "Company": "Destinyz",
     "Period": "Aug 2025 - Present",
     "Desc1": "Design and develop web applications with React and Laravel, integrating frontend components with backend services and REST APIs.",
     "Desc2": "Contribute to application architecture, authentication processes, and client-server integrations.",
-    "Desc3": "Lead code reviews for Git pull requests and maintain containerized local development environments.",
+    "Desc3": "Lead code reviews for Git pull requests and maintain development environments.",
     "Desc4": "Write scripts to facilitate application creation and deployment processes on Google Cloud Platform."
   },
     "Orange": {
@@ -85,6 +85,8 @@
   },
     "InProgress": {
         "Title": "In progress",
+        "Destinyz": "Independent Contractor at Destinyz",
+        "DestinyzDesc": "Design and develop web applications with React and Laravel on Google Cloud Platform.",
         "Coursera": "Google Cybersecurity Professional Certificate (Coursera)",
         "CourseraDesc": "Coursera certification in cybersecurity offered by Google.",
         "DESS": "DESS in Cybersecurity",
